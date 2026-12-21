@@ -1,4 +1,5 @@
-import 'package:flutter/widgets.dart';
+
+import 'package:material_ui/material_ui.dart';
 import 'package:swap_skills_app/features/onboarding/presentation/views/widgets/onboarding_view_body.dart';
 
 class OnboardingView extends StatelessWidget {
@@ -6,6 +7,6 @@ class OnboardingView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const OnboardingViewBody();
+    return const Scaffold(body:  OnboardingViewBody());
   }
 }
