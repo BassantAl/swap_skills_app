@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:swap_skills_app/core/routes/app_routes.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,9 +12,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-    //  home: MaterialApp.router(
-    //   routerConfig: ,
-    //  ),
+      debugShowCheckedModeBanner: false,
+      home: MaterialApp.router(routerConfig: AppRoutes.router),
     );
   }
 }
